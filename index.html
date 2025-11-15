@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS Code Tutorial - Guía Completa</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💻</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M75 25L50 5L25 25V75L50 95L75 75V25Z" fill="url(#gradient1)"/>
+                    <path d="M50 35L35 50L50 65L65 50L50 35Z" fill="#0A0E27"/>
+                    <defs>
+                        <linearGradient id="gradient1" x1="0" y1="0" x2="100" y2="100">
+                            <stop offset="0%" stop-color="#00D9FF"/>
+                            <stop offset="100%" stop-color="#9D00FF"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <h1>VS Code Tutorial</h1>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <nav class="nav">
+                <a href="#" class="nav-item active" data-section="multicursores">
+                    <span class="nav-icon">🖱️</span>
+                    <span class="nav-text">Multicursores y Selección Múltiple</span>
+                </a>
+                <a href="#" class="nav-item" data-section="snippets">
+                    <span class="nav-icon">✂️</span>
+                    <span class="nav-text">Cómo Crear y Usar Snippets</span>
+                </a>
+                <a href="#" class="nav-item" data-section="emmet">
+                    <span class="nav-icon">⚡</span>
+                    <span class="nav-text">Atajos de Emmet para HTML y CSS</span>
+                </a>
+                <a href="#" class="nav-item" data-section="atajos">
+                    <span class="nav-icon">⌨️</span>
+                    <span class="nav-text">Atajos de Teclado Clave</span>
+                </a>
+                <a href="#" class="nav-item" data-section="github">
+                    <span class="nav-icon">🌿</span>
+                    <span class="nav-text">Cómo trabajar con GitHub</span>
+                </a>
+                <a href="#" class="nav-item" data-section="copilot">
+                    <span class="nav-icon">🤖</span>
+                    <span class="nav-text">Cómo usar GitHub Copilot</span>
+                </a>
+                <a href="#" class="nav-item" data-section="settings">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-text">Archivo avanzado settings.json</span>
+                </a>
+                <a href="#" class="nav-item" data-section="extensiones">
+                    <span class="nav-icon">👌</span>
+                    <span class="nav-text">Extensiones Recomendadas</span>
+                </a>
+                <a href="#" class="nav-item" data-section="recursos">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-text">Recursos Adicionales</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content" id="content">
+            <!-- Section 1: Multicursores -->
+            <section class="section active" id="multicursores">
+                <h2 class="section-title">🖱️ Multicursores y Selección Múltiple</h2>
+                <p class="section-intro">Los multicursores permiten múltiples ediciones simultáneas. A continuación, todos los métodos para posicionar cursores en Windows.</p>
+                
+                <div class="card">
+                    <h3>Acciones Principales</h3>
+                    <div class="shortcuts-grid">
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd>
+                            </div>
+                            <div class="shortcut-desc">Agregar cursor arriba/abajo</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd>
+                            </div>
+                            <div class="shortcut-desc">Duplicar línea</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd>
+                            </div>
+                            <div class="shortcut-desc">Mover línea</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Shift </kbd> + <kbd>alt<kbd>↑</kbd> / <kbd>↓</kbd>
+                            </div>
+                            <div class="shortcut-desc">Agregar cursor arriba/abajo</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>´</kbd> / <kbd>'</kbd>
+                            </div>
+                            <div class="shortcut-desc">Cambiar tabulador</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>D</kbd>
+                            </div>
+                            <div class="shortcut-desc">Seleccionar siguiente ocurrencia</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Alt</kbd> + <kbd>Click</kbd>
+                            </div>
+                            <div class="shortcut-desc">Pasar a otro cursor</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Shift</kbd> + <kbd>E</kbd>
+                            </div>
+                            <div class="shortcut-desc">Abre la pantalla de la izquierda</div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>Click</kbd>
+                            </div>
+                            <div class="shortcut-desc">Agregar cursor con mouse</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Ejemplo Práctico</h3>
+                    <p>Coloca el cursor en "nombre", presiona <kbd>Ctrl</kbd> + <kbd>D</kbd> varias veces para seleccionar todas las ocurrencias y editarlas simultáneamente.</p>
+                    <div class="code-block">
+                        <pre><code>const nombre = "Juan";
+console.log(nombre);
+const nombreCompleto = nombre + " Pérez";
+alert(`Hola ${nombre}!`);</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Snippets -->
+            <section class="section" id="snippets">
+                <h2 class="section-title">✂️ Cómo Crear y Usar Snippets</h2>
+                <p class="section-intro">Los snippets son fragmentos de código reutilizables que puedes insertar con un atajo (prefix + Tab).</p>
+                
+                <div class="card">
+                    <h3>Pasos para Crear un Snippet</h3>
+                    <ol class="steps-list">
+                        <li>Ve a <strong>Archivo &gt; Preferencias &gt; Fragmentos de código del usuario</strong></li>
+                        <li>Selecciona el lenguaje (ej. <code>javascript.json</code>)</li>
+                        <li>Agrega tu snippet en formato JSON</li>
+                        <li>Guarda el archivo</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h3>Ejemplo: Componente React Funcional</h3>
+                    <p>Snippet que crea un componente funcional completo con prefix "rfc":</p>
+                    <div class="code-block">
+                        <pre><code>{
+  "React Function Component": {
+    "prefix": "rfc",
+    "body": [
+      "import React from 'react'",
+      "",
+      "function ${1:ComponentName}() {",
+      "  return (",
+      "    <div>",
+      "      ${2:content}",
+      "    </div>",
+      "  )",
+      "}",
+      "",
+      "export default ${1:ComponentName}"
+    ],
+    "description": "React Function Component"
+  }
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Tips Avanzados</h3>
+                    <div class="tips-grid">
+                        <div class="tip-item">
+                            <h4>Placeholders</h4>
+                            <p><code>${1:texto}</code> - Tab stops con texto por defecto</p>
+                        </div>
+                        <div class="tip-item">
+                            <h4>Choices</h4>
+                            <p><code>${1|uno,dos,tres|}</code> - Opciones seleccionables</p>
+                        </div>
+                        <div class="tip-item">
+                            <h4>Variables</h4>
+                            <p><code>${TM_SELECTED_TEXT}</code> - Texto seleccionado</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Emmet -->
+            <section class="section" id="emmet">
+                <h2 class="section-title">⚡ Atajos de Emmet para HTML y CSS</h2>
+                <p class="section-intro">Emmet es un superpoder integrado en VS Code que expande abreviaturas en código HTML/CSS.</p>
+                
+                <div class="card">
+                    <h3>Atajos Principales</h3>
+                    <div class="emmet-examples">
+                        <div class="emmet-item">
+                            <div class="emmet-input">div.container</div>
+                            <div class="emmet-arrow">→</div>
+                            <div class="emmet-output">&lt;div class="container"&gt;&lt;/div&gt;</div>
+                        </div>
+                        <div class="emmet-item">
+                            <div class="emmet-input">ul&gt;li.item$*3</div>
+                            <div class="emmet-arrow">→</div>
+                            <div class="emmet-output">3 items de lista numerados</div>
+                        </div>
+                        <div class="emmet-item">
+                            <div class="emmet-input">h1{Título}+p{Descripción}</div>
+                            <div class="emmet-arrow">→</div>
+                            <div class="emmet-output">Ambos elementos con texto</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Sintaxis Explicada</h3>
+                    <div class="syntax-grid">
+                        <div class="syntax-item">
+                            <div class="syntax-symbol">&gt;</div>
+                            <div class="syntax-name">Hijo</div>
+                            <div class="syntax-desc">Pone elemento dentro</div>
+                        </div>
+                        <div class="syntax-item">
+                            <div class="syntax-symbol">+</div>
+                            <div class="syntax-name">Hermano</div>
+                            <div class="syntax-desc">Pone elemento al mismo nivel</div>
+                        </div>
+                        <div class="syntax-item">
+                            <div class="syntax-symbol">.</div>
+                            <div class="syntax-name">Clase</div>
+                            <div class="syntax-desc">Añade clase CSS</div>
+                        </div>
+                        <div class="syntax-item">
+                            <div class="syntax-symbol">*</div>
+                            <div class="syntax-name">Multiplicación</div>
+                            <div class="syntax-desc">Repite elemento</div>
+                        </div>
+                        <div class="syntax-item">
+                            <div class="syntax-symbol">$</div>
+                            <div class="syntax-name">Numeración</div>
+                            <div class="syntax-desc">Incrementa números</div>
+                        </div>
+                        <div class="syntax-item">
+                            <div class="syntax-symbol">{}</div>
+                            <div class="syntax-name">Texto</div>
+                            <div class="syntax-desc">Inserta texto</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Ejemplo Completo</h3>
+                    <div class="code-block">
+                        <pre><code><!-- Escribe esto: -->
+div.container&gt;header.header+main.main&gt;section.hero&gt;h1{Título}+p{Descripción}+button.btn{Empezar}
+
+<!-- Presiona Tab y obtienes: -->
+&lt;div class="container"&gt;
+  &lt;header class="header"&gt;&lt;/header&gt;
+  &lt;main class="main"&gt;
+    &lt;section class="hero"&gt;
+      &lt;h1&gt;Título&lt;/h1&gt;
+      &lt;p&gt;Descripción&lt;/p&gt;
+      &lt;button class="btn"&gt;Empezar&lt;/button&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+&lt;/div&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Atajos -->
+            <section class="section" id="atajos">
+                <h2 class="section-title">⌨️ Atajos de Teclado Clave</h2>
+                <p class="section-intro">Funciones esenciales para acelerar tu flujo de trabajo en Windows.</p>
+                
+                <div class="card">
+                    <h3>Atajos Críticos</h3>
+                    <div class="shortcuts-grid">
+                        <div class="shortcut-item featured">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>
+                            </div>
+                            <div class="shortcut-desc">Paleta de comandos (¡El más importante!)</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>F</kbd>
+                            </div>
+                            <div class="shortcut-desc">Buscar en archivo</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>H</kbd>
+                            </div>
+                            <div class="shortcut-desc">Reemplazar</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>P</kbd>
+                            </div>
+                            <div class="shortcut-desc">Ir a archivo</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>G</kbd>
+                            </div>
+                            <div class="shortcut-desc">Ir a línea</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>`</kbd>
+                            </div>
+                            <div class="shortcut-desc">Terminal</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>F2</kbd>
+                            </div>
+                            <div class="shortcut-desc">Renombrar símbolo</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>F12</kbd>
+                            </div>
+                            <div class="shortcut-desc">Ir a definición</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd>
+                            </div>
+                            <div class="shortcut-desc">Formatear código</div>
+                        </div>
+                        <div class="shortcut-item">
+                            <div class="shortcut-keys">
+                                <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Down</kbd>
+                            </div>
+                            <div class="shortcut-desc">Duplicar línea</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card info-card">
+                    <h3>💡 Nota sobre Personalización</h3>
+                    <p>Todos estos atajos pueden personalizarse en <strong>Archivo &gt; Preferencias &gt; Métodos abreviados de teclado</strong> o presionando <kbd>Ctrl</kbd> + <kbd>K</kbd> luego <kbd>Ctrl</kbd> + <kbd>S</kbd>.</p>
+                </div>
+            </section>
+
+            <!-- Section 5: GitHub -->
+            <section class="section" id="github">
+                <h2 class="section-title">🌿 Cómo trabajar con GitHub</h2>
+                <p class="section-intro">VS Code tiene integración fantástica con Git.</p>
+                
+                <div class="card">
+                    <h3>Pasos Básicos</h3>
+                    <ol class="steps-list">
+                        <li>Abre Control de código fuente: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd></li>
+                        <li>Inicializa repositorio con <code>git init</code></li>
+                        <li>Clona repositorios con <strong>Git: Clone</strong> desde la paleta de comandos</li>
+                        <li>Haz commit con mensaje descriptivo</li>
+                        <li>Sincroniza con Push/Pull</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h3>Flujo de Trabajo Git</h3>
+                    <div class="workflow-steps">
+                        <div class="workflow-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Modificar Archivos</h4>
+                                <p>Edita tus archivos en el editor</p>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Stage Changes</h4>
+                                <p>Marca los cambios para commit (botón +)</p>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Commit</h4>
+                                <p>Escribe un mensaje descriptivo y confirma</p>
+                            </div>
+                        </div>
+                        <div class="workflow-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Push</h4>
+                                <p>Sube tus cambios al repositorio remoto</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Extensiones Recomendadas</h3>
+                    <div class="extensions-grid">
+                        <div class="extension-card">
+                            <h4>GitLens</h4>
+                            <p>Ver quién modificó cada línea, historial de cambios y mucho más</p>
+                        </div>
+                        <div class="extension-card">
+                            <h4>Git Graph</h4>
+                            <p>Árbol visual de ramas, commits y merge</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+<div class="card">
+                    <h3>Extensiones Recomendadas</h3>
+                    <div class="extensions-grid">
+                        <div class="extension-card">
+                            <h4>GitLens</h4>
+                            <p>Ver quién modificó cada línea, historial de cambios y mucho más</p>
+                        </div>
+                        <div class="extension-card">
+                            <h4>Git Graph</h4>
+                            <p>Árbol visual de ramas, commits y merge</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+<div class="card">
+                    <h3>Git de Rastreo</h3>
+                    <div class="extensions-grid">
+                        <div class="extension-card">
+                            <h4>Git Log</h4>
+                            <p>Archivo de ratreo</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Section 6: Copilot -->
+            <section class="section" id="copilot">
+                <h2 class="section-title">🤖 Cómo usar GitHub Copilot</h2>
+                <p class="section-intro">Integra el asistente de IA para autocompletar código inteligentemente.</p>
+                
+                <div class="card">
+                    <h3>Instalación</h3>
+                    <ol class="steps-list">
+                        <li>Instala la extensión <strong>GitHub Copilot</strong> del Marketplace</li>
+                        <li>Inicia sesión con tu cuenta de GitHub</li>
+                        <li>Autoriza Copilot en tu cuenta</li>
+                        <li>Reinicia VS Code si es necesario</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h3>Uso Básico</h3>
+                    <div class="usage-grid">
+                        <div class="usage-item">
+                            <div class="usage-icon">✍️</div>
+                            <h4>Escribe código o comentarios</h4>
+                            <p>Por ejemplo: <code>// Función que revierta un string</code></p>
+                        </div>
+                        <div class="usage-item">
+                            <div class="usage-icon">💡</div>
+                            <h4>Copilot sugiere autocompletados</h4>
+                            <p>Aparecerán en gris mientras escribes</p>
+                        </div>
+                        <div class="usage-item">
+                            <div class="usage-icon">✅</div>
+                            <h4>Acepta o rechaza</h4>
+                            <p><kbd>Tab</kbd> para aceptar, <kbd>Esc</kbd> para rechazar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Aplicaciones</h3>
+                    <ul class="benefits-list">
+                        <li>Autocompletar funciones complejas</li>
+                        <li>Escribir tests automáticamente</li>
+                        <li>Maquetar HTML rápidamente</li>
+                        <li>Generar documentación</li>
+                        <li>Convertir comentarios en código</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Section 7: Settings -->
+            <section class="section" id="settings">
+                <h2 class="section-title">⚙️ Archivo avanzado settings.json</h2>
+                <p class="section-intro">Personaliza VS Code editando settings.json.</p>
+                
+                <div class="card">
+                    <h3>Cómo Acceder</h3>
+                    <p><strong>Archivo &gt; Preferencias &gt; Configuración</strong> y luego haz clic en el icono de <strong>settings.json</strong> en la esquina superior derecha.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Configuración Completa de Ejemplo</h3>
+                    <div class="code-block">
+                        <pre><code>{
+  // Tema de color
+  "workbench.colorTheme": "One Dark Pro",
+  
+  // Fuente y tamaño
+  "editor.fontFamily": "'Fira Code', 'Cascadia Code', Consolas, monospace",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  
+  // Formateado automático
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  
+  // Guardado automático
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  
+  // GitHub Copilot
+  "github.copilot.enable": {
+    "*": true
+  },
+  
+  // Git
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  
+  // Tab completion
+  "editor.tabCompletion": "on",
+  "editor.suggestSelection": "first",
+  
+  // Minimap
+  "editor.minimap.enabled": true,
+  "editor.minimap.maxColumn": 80,
+  
+  // Bracket pair colorization
+  "editor.bracketPairColorization.enabled": true,
+  
+  // Terminal
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.cursorBlinking": true
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Explicación Línea por Línea</h3>
+                    <div class="settings-explanation">
+                        <div class="setting-item">
+                            <code>workbench.colorTheme</code>
+                            <p>Define el tema de color de tu editor</p>
+                        </div>
+                        <div class="setting-item">
+                            <code>editor.fontFamily</code>
+                            <p>Fuente utilizada en el editor (Fira Code soporta ligatures)</p>
+                        </div>
+                        <div class="setting-item">
+                            <code>editor.formatOnSave</code>
+                            <p>Formatea automáticamente al guardar el archivo</p>
+                        </div>
+                        <div class="setting-item">
+                            <code>files.autoSave</code>
+                            <p>Guarda automáticamente después de un delay</p>
+                        </div>
+                        <div class="setting-item">
+                            <code>github.copilot.enable</code>
+                            <p>Activa GitHub Copilot para todos los lenguajes</p>
+                        </div>
+                        <div class="setting-item">
+                            <code>git.autofetch</code>
+                            <p>Actualiza automáticamente los cambios remotos</p>
+                        </div>
+                        <div class="setting-item">
+                            <code>editor.bracketPairColorization.enabled</code>
+                            <p>Colorea los pares de llaves/paréntesis</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 8: Extensiones -->
+            <section class="section" id="extensiones">
+                <h2 class="section-title">👌 Extensiones Recomendadas</h2>
+                <p class="section-intro">Potencia tu VS Code con estas extensiones esenciales.</p>
+                
+                <div class="extensions-showcase">
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">1</span>
+                            <h3>Error Lens</h3>
+                        </div>
+                        <p>Muestra errores y warnings inline, directamente en la línea de código</p>
+                        <div class="extension-tags">
+                            <span class="tag">Productividad</span>
+                            <span class="tag">Debug</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">2</span>
+                            <h3>Material Icon Theme</h3>
+                        </div>
+                        <p>Iconos bonitos y legibles para tus archivos y carpetas</p>
+                        <div class="extension-tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Temas</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">3</span>
+                            <h3>Activity Bar</h3>
+                        </div>
+                        <p>Personaliza la barra lateral con tus herramientas favoritas</p>
+                        <div class="extension-tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Customización</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">4</span>
+                            <h3>Auto Rename Tag</h3>
+                        </div>
+                        <p>Renombra etiquetas HTML/XML automáticamente al editar</p>
+                        <div class="extension-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Productividad</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">5</span>
+                            <h3>Todo Highlight</h3>
+                        </div>
+                        <p>Resalta comentarios TODO, FIXME, NOTE y más en tu código</p>
+                        <div class="extension-tags">
+                            <span class="tag">Organización</span>
+                            <span class="tag">Comentarios</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">6</span>
+                            <h3>Better Comments</h3>
+                        </div>
+                        <p>Estiliza tus comentarios con colores según su categoría</p>
+                        <div class="extension-tags">
+                            <span class="tag">Comentarios</span>
+                            <span class="tag">Legibilidad</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">7</span>
+                            <h3>GitHub Copilot</h3>
+                        </div>
+                        <p>Autocompletado con IA para acelerar tu desarrollo</p>
+                        <div class="extension-tags">
+                            <span class="tag">IA</span>
+                            <span class="tag">Productividad</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">8</span>
+                            <h3>GitLens</h3>
+                        </div>
+                        <p>Integración Git avanzada con blame, historial y más</p>
+                        <div class="extension-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">Control de versiones</span>
+                        </div>
+                    </div>
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">9</span>
+                            <h3>Prettier</h3>
+                        </div>
+                        <p>Formateador de código para múltiples lenguajes</p>
+                        <div class="extension-tags">
+                            <span class="tag">Formato</span>
+                            <span class="tag">Calidad</span>
+                        </div>
+                    </div>
+
+
+                    <div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">10</span>
+                            <h3>LiveStrem</h3>
+                        </div>
+                        <p>Hosting Local</p>
+                        <div class="extension-tags">
+                            <span class="tag">Formato</span>
+                            <span class="tag">Desarrollo</span>
+                        </div>
+                    </div>
+
+<div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">11</span>
+                            <h3>Bearded icons</h3>
+                        </div>
+                        <p>Iconos</p>
+                        <div class="extension-tags">
+                            <span class="tag">Formato</span>
+                            <span class="tag">Calidad</span>
+                        </div>
+                    </div>
+
+<div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">12</span>
+                            <h3>Intellicode</h3>
+                        </div>
+                        <p>Corregir Codigo</p>
+                        <div class="extension-tags">
+                            <span class="tag">Formato</span>
+                            <span class="tag">Calidad</span>
+                        </div>
+                    </div>
+                </div>
+            
+<div class="extension-card-full">
+                        <div class="extension-header">
+                            <span class="extension-number">13</span>
+                            <h3>Iden Raiwown</h3>
+                        </div>
+                        <p>Marca de manera facil la identacion</p>
+                        <div class="extension-tags">
+                            <span class="tag">Formato</span>
+                            <span class="tag">Calidad</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Section 9: Recursos -->
+            <section class="section" id="recursos">
+                <h2 class="section-title">📚 Recursos Adicionales</h2>
+                <p class="section-intro">Links útiles para seguir aprendiendo y mejorar tu experiencia con VS Code.</p>
+                
+                <div class="card">
+                    <h3>Documentación Oficial</h3>
+                    <ul class="resources-list">
+                        <li><a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener">📖 VS Code Documentation</a></li>
+                        <li><a href="https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf" target="_blank" rel="noopener">⌨️ Keyboard Shortcuts Reference (PDF)</a></li>
+                        <li><a href="https://marketplace.visualstudio.com/vscode" target="_blank" rel="noopener">🛒 VS Code Marketplace</a></li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Comunidades y Foros</h3>
+                    <ul class="resources-list">
+                        <li><a href="https://stackoverflow.com/questions/tagged/visual-studio-code" target="_blank" rel="noopener">💬 Stack Overflow - VS Code</a></li>
+                        <li><a href="https://github.com/microsoft/vscode" target="_blank" rel="noopener">🐙 VS Code GitHub Repository</a></li>
+                        <li><a href="https://www.reddit.com/r/vscode/" target="_blank" rel="noopener">🔴 Reddit - r/vscode</a></li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Tutoriales y Cursos Recomendados</h3>
+                    <ul class="resources-list">
+                        <li><a href="https://www.youtube.com/results?search_query=vscode+tutorial" target="_blank" rel="noopener">📺 YouTube - VS Code Tutorials</a></li>
+                        <li><a href="https://code.visualstudio.com/learn" target="_blank" rel="noopener">🎓 VS Code Learning Resources</a></li>
+                        <li><a href="https://vscodecandothat.com/" target="_blank" rel="noopener">✨ VS Code Can Do That</a></li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Temas y Personalización</h3>
+                    <ul class="resources-list">
+                        <li><a href="https://vscodethemes.com/" target="_blank" rel="noopener">🎨 VS Code Themes</a></li>
+                        <li><a href="https://github.com/tonsky/FiraCode" target="_blank" rel="noopener">🔤 Fira Code Font (Ligatures)</a></li>
+                        <li><a href="https://www.nerdfonts.com/" target="_blank" rel="noopener">🤓 Nerd Fonts</a></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>VS Code Tutorial © 2025 - Hecho con 💙 para desarrolladores</p>
+            <p class="footer-note">Presiona <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> para abrir la paleta de comandos</p>
+        </div>
+    </footer>
+
+    <style>
+        :root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04),
+    0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04),
+    0 4px 6px -2px rgba(0, 0, 0, 0.02);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Custom colors for this app */
+  --neon-cyan: #00D9FF;
+  --neon-teal: #00E5B8;
+  --neon-magenta: #FF006E;
+  --neon-purple: #9D00FF;
+  --bg-gradient-start: #0A0E27;
+  --bg-gradient-end: #1a0a2e;
+  --bg-card: rgba(15, 20, 40, 0.8);
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0A0;
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2')
+    format('woff2');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family-base);
+    background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header Styles */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: rgba(10, 14, 39, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 217, 255, 0.2);
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 217, 255, 0.1);
+}
+
+.header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--space-24);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-16);
+}
+
+.logo svg {
+    filter: drop-shadow(0 0 10px rgba(0, 217, 255, 0.6));
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { filter: drop-shadow(0 0 10px rgba(0, 217, 255, 0.6)); }
+    50% { filter: drop-shadow(0 0 20px rgba(157, 0, 255, 0.8)); }
+}
+
+.logo h1 {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.02em;
+}
+
+.mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: var(--space-8);
+}
+
+.mobile-menu-btn span {
+    width: 25px;
+    height: 3px;
+    background: var(--neon-cyan);
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+/* Main Container */
+.main-container {
+    display: flex;
+    margin-top: 70px;
+    min-height: calc(100vh - 70px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 320px;
+    background: rgba(10, 14, 39, 0.9);
+    border-right: 1px solid rgba(0, 217, 255, 0.2);
+    padding: var(--space-24) var(--space-16);
+    position: sticky;
+    top: 70px;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+    transition: transform 0.3s;
+}
+
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: rgba(0, 217, 255, 0.3);
+    border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 217, 255, 0.5);
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+    padding: var(--space-12) var(--space-16);
+    border-radius: var(--radius-base);
+    text-decoration: none;
+    color: var(--text-secondary);
+    transition: all 0.3s;
+    border: 1px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--neon-cyan);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.nav-item:hover {
+    background: rgba(0, 217, 255, 0.1);
+    border-color: rgba(0, 217, 255, 0.3);
+    color: var(--neon-cyan);
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.2);
+    transform: translateX(5px);
+}
+
+.nav-item:hover::before {
+    opacity: 1;
+}
+
+.nav-item.active {
+    background: rgba(0, 217, 255, 0.15);
+    border-color: rgba(0, 217, 255, 0.5);
+    color: var(--neon-cyan);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+}
+
+.nav-item.active::before {
+    opacity: 1;
+}
+
+.nav-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.nav-text {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: var(--space-32);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.section.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section-title {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-16);
+    background: linear-gradient(135deg, var(--neon-cyan), var(--neon-teal));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+}
+
+.section-intro {
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-32);
+    line-height: 1.8;
+}
+
+/* Card Styles */
+.card {
+    background: var(--bg-card);
+    border: 1px solid rgba(0, 217, 255, 0.2);
+    border-radius: var(--radius-lg);
+    padding: var(--space-24);
+    margin-bottom: var(--space-24);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 217, 255, 0.2);
+    border-color: rgba(0, 217, 255, 0.4);
+}
+
+.card h3 {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-16);
+    color: var(--neon-teal);
+    font-weight: var(--font-weight-semibold);
+}
+
+.card h4 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-8);
+    color: var(--neon-cyan);
+}
+
+.card p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-12);
+}
+
+/* Shortcuts Grid */
+.shortcuts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-16);
+}
+
+.shortcut-item {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-16);
+    border-radius: var(--radius-base);
+    border: 1px solid rgba(0, 217, 255, 0.15);
+    transition: all 0.3s;
+}
+
+.shortcut-item:hover {
+    border-color: rgba(0, 217, 255, 0.4);
+    background: rgba(0, 217, 255, 0.05);
+    transform: scale(1.02);
+}
+
+.shortcut-item.featured {
+    border-color: var(--neon-magenta);
+    background: rgba(255, 0, 110, 0.1);
+}
+
+.shortcut-keys {
+    margin-bottom: var(--space-8);
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    font-size: var(--font-size-base);
+}
+
+.shortcut-desc {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+kbd {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 217, 255, 0.3);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-family: var(--font-family-mono);
+    font-size: 12px;
+    color: var(--neon-cyan);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    display: inline-block;
+}
+
+/* Code Block */
+.code-block {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 217, 255, 0.2);
+    border-radius: var(--radius-base);
+    overflow-x: auto;
+    margin: var(--space-16) 0;
+}
+
+.code-block pre {
+    margin: 0;
+    padding: var(--space-20);
+}
+
+.code-block code {
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+    color: #a9b7c6;
+    display: block;
+}
+
+/* Lists */
+.steps-list {
+    list-style: none;
+    counter-reset: step-counter;
+    padding-left: 0;
+}
+
+.steps-list li {
+    counter-increment: step-counter;
+    position: relative;
+    padding-left: 50px;
+    margin-bottom: var(--space-16);
+    color: var(--text-secondary);
+}
+
+.steps-list li::before {
+    content: counter(step-counter);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-bold);
+    color: white;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.5);
+}
+
+.steps-list li strong {
+    color: var(--neon-cyan);
+}
+
+.steps-list li code {
+    background: rgba(0, 217, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 3px;
+    color: var(--neon-teal);
+    font-size: 13px;
+}
+
+/* Tips Grid */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-16);
+}
+
+.tip-item {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-16);
+    border-radius: var(--radius-base);
+    border: 1px solid rgba(157, 0, 255, 0.3);
+}
+
+.tip-item h4 {
+    color: var(--neon-purple);
+    margin-bottom: var(--space-8);
+}
+
+.tip-item p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.tip-item code {
+    color: var(--neon-magenta);
+    font-size: 12px;
+}
+
+/* Emmet Examples */
+.emmet-examples {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
+}
+
+.emmet-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-16);
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-16);
+    border-radius: var(--radius-base);
+    flex-wrap: wrap;
+}
+
+.emmet-input {
+    flex: 1;
+    min-width: 150px;
+    font-family: var(--font-family-mono);
+    color: var(--neon-magenta);
+    font-weight: var(--font-weight-medium);
+}
+
+.emmet-arrow {
+    color: var(--neon-cyan);
+    font-size: 20px;
+}
+
+.emmet-output {
+    flex: 2;
+    min-width: 200px;
+    font-family: var(--font-family-mono);
+    color: var(--neon-teal);
+    font-size: var(--font-size-sm);
+}
+
+/* Syntax Grid */
+.syntax-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--space-16);
+}
+
+.syntax-item {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-16);
+    border-radius: var(--radius-base);
+    text-align: center;
+    border: 1px solid rgba(0, 217, 255, 0.15);
+    transition: all 0.3s;
+}
+
+.syntax-item:hover {
+    border-color: rgba(0, 217, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+.syntax-symbol {
+    font-size: 32px;
+    font-weight: var(--font-weight-bold);
+    color: var(--neon-cyan);
+    margin-bottom: var(--space-8);
+    font-family: var(--font-family-mono);
+}
+
+.syntax-name {
+    font-weight: var(--font-weight-semibold);
+    color: var(--neon-teal);
+    margin-bottom: var(--space-4);
+}
+
+.syntax-desc {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+/* Workflow Steps */
+.workflow-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-16);
+}
+
+.workflow-step {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-20);
+    border-radius: var(--radius-base);
+    border: 1px solid rgba(0, 229, 184, 0.3);
+    position: relative;
+}
+
+.step-number {
+    position: absolute;
+    top: -15px;
+    left: 20px;
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(135deg, var(--neon-teal), var(--neon-cyan));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-bold);
+    box-shadow: 0 0 15px rgba(0, 229, 184, 0.5);
+}
+
+.step-content h4 {
+    margin-top: var(--space-12);
+    margin-bottom: var(--space-8);
+}
+
+.step-content p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+/* Extensions Grid */
+.extensions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-16);
+}
+
+.extension-card {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-20);
+    border-radius: var(--radius-base);
+    border: 1px solid rgba(0, 217, 255, 0.2);
+    transition: all 0.3s;
+}
+
+.extension-card:hover {
+    border-color: rgba(0, 217, 255, 0.5);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 217, 255, 0.2);
+}
+
+.extension-card h4 {
+    color: var(--neon-cyan);
+    margin-bottom: var(--space-12);
+}
+
+.extension-card p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+/* Extensions Showcase */
+.extensions-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
+}
+
+.extension-card-full {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-20);
+    border-radius: var(--radius-base);
+    border: 1px solid rgba(0, 217, 255, 0.2);
+    transition: all 0.3s;
+}
+
+.extension-card-full:hover {
+    border-color: rgba(0, 217, 255, 0.5);
+    transform: translateX(5px);
+    box-shadow: 0 4px 20px rgba(0, 217, 255, 0.2);
+}
+
+.extension-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-16);
+    margin-bottom: var(--space-12);
+}
+
+.extension-number {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-lg);
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.5);
+    flex-shrink: 0;
+}
+
+.extension-header h3 {
+    margin: 0;
+    color: var(--neon-cyan);
+}
+
+.extension-tags {
+    display: flex;
+    gap: var(--space-8);
+    flex-wrap: wrap;
+    margin-top: var(--space-12);
+}
+
+.tag {
+    padding: 4px 12px;
+    background: rgba(157, 0, 255, 0.2);
+    border: 1px solid rgba(157, 0, 255, 0.4);
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    color: var(--neon-purple);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Usage Grid */
+.usage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-20);
+}
+
+.usage-item {
+    text-align: center;
+    padding: var(--space-16);
+}
+
+.usage-icon {
+    font-size: 40px;
+    margin-bottom: var(--space-12);
+}
+
+.usage-item h4 {
+    margin-bottom: var(--space-8);
+}
+
+.usage-item p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.usage-item code {
+    background: rgba(0, 217, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 3px;
+    color: var(--neon-teal);
+}
+
+/* Benefits List */
+.benefits-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.benefits-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: var(--space-12);
+    color: var(--text-secondary);
+}
+
+.benefits-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--neon-teal);
+    font-weight: var(--font-weight-bold);
+    font-size: 18px;
+}
+
+/* Settings Explanation */
+.settings-explanation {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
+}
+
+.setting-item {
+    background: rgba(0, 0, 0, 0.3);
+    padding: var(--space-16);
+    border-radius: var(--radius-base);
+    border-left: 3px solid var(--neon-cyan);
+}
+
+.setting-item code {
+    color: var(--neon-magenta);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-base);
+}
+
+.setting-item p {
+    margin: var(--space-8) 0 0 0;
+    font-size: var(--font-size-sm);
+}
+
+/* Resources List */
+.resources-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.resources-list li {
+    margin-bottom: var(--space-12);
+}
+
+.resources-list a {
+    color: var(--neon-cyan);
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+}
+
+.resources-list a:hover {
+    color: var(--neon-teal);
+    text-shadow: 0 0 10px rgba(0, 229, 184, 0.5);
+    transform: translateX(5px);
+}
+
+/* Info Card */
+.info-card {
+    background: rgba(0, 229, 184, 0.1);
+    border-color: rgba(0, 229, 184, 0.3);
+}
+
+.info-card h3 {
+    color: var(--neon-teal);
+}
+
+/* Footer */
+.footer {
+    background: rgba(10, 14, 39, 0.95);
+    border-top: 1px solid rgba(0, 217, 255, 0.2);
+    padding: var(--space-24);
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer p {
+    color: var(--text-secondary);
+    margin: var(--space-8) 0;
+}
+
+.footer-note {
+    font-size: var(--font-size-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-8);
+    flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 260px;
+    }
+    
+    .content {
+        padding: var(--space-24);
+    }
+}
+
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: flex;
+    }
+    
+    .sidebar {
+        position: fixed;
+        left: 0;
+        top: 70px;
+        transform: translateX(-100%);
+        z-index: 999;
+        width: 280px;
+    }
+    
+    .sidebar.active {
+        transform: translateX(0);
+    }
+    
+    .content {
+        padding: var(--space-20);
+    }
+    
+    .section-title {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .shortcuts-grid,
+    .syntax-grid,
+    .workflow-steps,
+    .extensions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .emmet-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .logo h1 {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+@media (max-width: 480px) {
+    .header-content {
+        padding: 0 var(--space-16);
+    }
+    
+    .content {
+        padding: var(--space-16);
+    }
+    
+    .card {
+        padding: var(--space-16);
+    }
+    
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .logo h1 {
+        font-size: var(--font-size-xl);
+    }
+    
+    .logo svg {
+        width: 30px;
+        height: 30px;
+    }
+}
+    </style>
+
+    <script>
+        // Navigation functionality
+const navItems = document.querySelectorAll('.nav-item');
+const sections = document.querySelectorAll('.section');
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const sidebar = document.getElementById('sidebar');
+
+// Handle navigation clicks
+navItems.forEach(item => {
+    item.addEventListener('click', (e) => {
+        e.preventDefault();
+        
+        const targetSection = item.getAttribute('data-section');
+        
+        // Update active nav item
+        navItems.forEach(nav => nav.classList.remove('active'));
+        item.classList.add('active');
+        
+        // Update active section
+        sections.forEach(section => section.classList.remove('active'));
+        document.getElementById(targetSection).classList.add('active');
+        
+        // Close mobile menu if open
+        if (window.innerWidth <= 768) {
+            sidebar.classList.remove('active');
+        }
+        
+        // Scroll to top of content
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+});
+
+// Mobile menu toggle
+if (mobileMenuBtn) {
+    mobileMenuBtn.addEventListener('click', () => {
+        sidebar.classList.toggle('active');
+    });
+}
+
+// Close sidebar when clicking outside on mobile
+if (window.innerWidth <= 768) {
+    document.addEventListener('click', (e) => {
+        if (!sidebar.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+            sidebar.classList.remove('active');
+        }
+    });
+}
+
+// Handle window resize
+window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+        sidebar.classList.remove('active');
+    }
+});
+    </script>
+</body>
+</html>
